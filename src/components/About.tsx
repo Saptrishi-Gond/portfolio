@@ -1,5 +1,6 @@
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
 import { 
   Code2, 
   Palette, 
@@ -8,37 +9,52 @@ import {
   Lightbulb, 
   Target,
   Heart,
-  Coffee
+  Coffee,
+  Download,
+  MapPin,
+  Mail,
+  Phone
 } from 'lucide-react';
+import profileImage from '@/assets/saptrishi-profile.jpg';
 
 const About = () => {
   const skills = [
-    { category: 'Frontend', items: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Vue.js'] },
-    { category: 'Backend', items: ['Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'API Design'] },
-    { category: 'Design', items: ['Figma', 'Adobe XD', 'UI/UX', 'Prototyping', 'Design Systems'] },
-    { category: 'Tools', items: ['Git', 'Docker', 'AWS', 'CI/CD', 'Testing'] }
+    { category: 'Frontend', items: ['HTML', 'CSS', 'JavaScript', 'React.js'] },
+    { category: 'Backend & Database', items: ['Core Java', 'SQL', 'PHP'] },
+    { category: 'Tools & Design', items: ['Git/GitHub', 'UI/UX Basics'] }
   ];
 
-  const values = [
+  const services = [
+    'Custom Web Development',
+    'Database Design', 
+    'E-commerce Solutions',
+    'Learning Management Systems',
+    'UI/UX Implementation',
+    'API Development',
+    'System Integration'
+  ];
+
+  const projects = [
     {
-      icon: <Code2 className="h-8 w-8" />,
-      title: 'Clean Code',
-      description: 'Writing maintainable, scalable, and efficient code that stands the test of time.'
+      title: 'Learning Management System (LearnX)',
+      period: '02/2025 - 03/2025',
+      description: 'Developed the frontend including course pages, authentication, and dashboards.',
+      tech: ['React.js', 'HTML', 'CSS', 'JavaScript']
     },
     {
-      icon: <Palette className="h-8 w-8" />,
-      title: 'Design First',
-      description: 'Believing that great user experience starts with thoughtful design and attention to detail.'
+      title: 'E-Commerce Website',
+      description: 'Designed the entire frontend including cart and product UI.',
+      tech: ['HTML', 'CSS', 'JavaScript']
     },
     {
-      icon: <Zap className="h-8 w-8" />,
-      title: 'Innovation',
-      description: 'Constantly exploring new technologies and methodologies to deliver cutting-edge solutions.'
+      title: 'Domain Generator Platform',
+      description: 'Developed frontend with domain generation, user authentication, and pricing features.',
+      tech: ['React.js', 'TypeScript', 'Tailwind CSS', 'Supabase']
     },
     {
-      icon: <Users className="h-8 w-8" />,
-      title: 'Collaboration',
-      description: 'Working closely with teams and clients to achieve shared goals and exceed expectations.'
+      title: 'Zoo Management System',
+      description: 'A comprehensive system for managing zoo operations.',
+      tech: ['PHP', 'HTML', 'CSS', 'JavaScript']
     }
   ];
 
@@ -47,13 +63,41 @@ const About = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl sm:text-5xl font-bold text-gradient mb-6">
-            About Me
+          <div className="flex justify-center mb-8">
+            <div className="relative">
+              <img 
+                src={profileImage} 
+                alt="Saptrishi Gond - Full Stack Web Developer" 
+                className="w-32 h-32 rounded-full object-cover border-4 border-primary/20 shadow-lg"
+              />
+              <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-primary/20 to-transparent"></div>
+            </div>
+          </div>
+          <h2 className="text-4xl sm:text-5xl font-bold text-gradient mb-4">
+            SAPTRISHI GOND
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Passionate about creating digital experiences that make a difference. 
-            Let me share my story and what drives me forward.
-          </p>
+          <h3 className="text-2xl text-primary mb-6">Full Stack Web Developer</h3>
+          <div className="flex flex-wrap justify-center gap-6 text-muted-foreground mb-6">
+            <div className="flex items-center gap-2">
+              <MapPin className="h-4 w-4" />
+              <span>Patna</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Mail className="h-4 w-4" />
+              <span>saptrishigond@gmail.com</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Phone className="h-4 w-4" />
+              <span>9097668838</span>
+            </div>
+          </div>
+          <Button 
+            onClick={() => window.open('/resume.pdf', '_blank')}
+            className="bg-primary hover:bg-primary/90 text-primary-foreground"
+          >
+            <Download className="h-4 w-4 mr-2" />
+            Download Resume
+          </Button>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">
@@ -69,59 +113,50 @@ const About = () => {
               
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  Welcome to my digital forge! I'm Saptrishi, a passionate developer and designer 
-                  who believes in the power of technology to transform ideas into reality. My journey 
-                  began with a simple curiosity about how websites work, which quickly evolved into 
-                  a deep passion for creating exceptional digital experiences.
+                  Passionate and creative BCA graduate with a strong focus on frontend development 
+                  and user-centric design. Skilled in React.js, HTML, CSS, and JavaScript, with 
+                  hands-on experience building real-world web applications.
                 </p>
                 
                 <p>
-                  Over the years, I've had the privilege of working on diverse projects, from 
-                  sleek landing pages to complex web applications. Each project has taught me 
-                  something new and reinforced my belief that great software is built at the 
-                  intersection of beautiful design and robust engineering.
+                  Dedicated to continuously learning and growing as a full-stack developer. 
+                  I have completed internships in both full-stack development and game development, 
+                  where I built web applications using MERN Stack and created engaging games.
                 </p>
                 
                 <p>
-                  When I'm not coding, you'll find me exploring new design trends, contributing 
-                  to open-source projects, or sharing knowledge with the developer community. 
-                  I believe in continuous learning and the power of collaboration to push the 
-                  boundaries of what's possible.
+                  My experience includes developing comprehensive systems like Learning Management 
+                  platforms, E-commerce websites, and Domain Generator platforms. I believe in 
+                  creating solutions that not only work efficiently but also provide excellent 
+                  user experiences.
                 </p>
               </div>
 
               <div className="flex items-center mt-6 pt-6 border-t border-border">
                 <Coffee className="h-5 w-5 text-primary mr-2" />
                 <span className="text-sm text-muted-foreground">
-                  Fueled by coffee and driven by passion for excellence
+                  Passionate about web development and continuous learning
                 </span>
               </div>
             </Card>
 
-            {/* Core Values */}
+            {/* Services Offered */}
             <Card className="card-glass p-8">
               <div className="flex items-center mb-6">
                 <div className="p-3 rounded-full bg-accent/20 text-accent mr-4">
                   <Target className="h-6 w-6" />
                 </div>
-                <h3 className="text-2xl font-bold text-foreground">My Values</h3>
+                <h3 className="text-2xl font-bold text-foreground">Services Offered</h3>
               </div>
 
-              <div className="grid sm:grid-cols-2 gap-6">
-                {values.map((value, index) => (
+              <div className="grid sm:grid-cols-2 gap-3">
+                {services.map((service, index) => (
                   <div
                     key={index}
-                    className="p-4 rounded-lg bg-muted/30 hover:bg-muted/50 transition-colors duration-300"
+                    className="p-3 rounded-lg bg-muted/30 hover:bg-muted/50 transition-colors duration-300 flex items-center"
                   >
-                    <div className="flex items-center mb-3">
-                      <div className="p-2 rounded-lg bg-primary/20 text-primary mr-3">
-                        {value.icon}
-                      </div>
-                      <h4 className="font-semibold text-foreground">{value.title}</h4>
-                    </div>
-                    <p className="text-sm text-muted-foreground leading-relaxed">
-                      {value.description}
-                    </p>
+                    <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
+                    <span className="text-foreground">{service}</span>
                   </div>
                 ))}
               </div>
@@ -160,30 +195,39 @@ const About = () => {
               </div>
             </Card>
 
-            {/* Fun Facts */}
+            {/* Projects */}
             <Card className="card-glass p-8">
               <div className="flex items-center mb-6">
                 <div className="p-3 rounded-full bg-primary/20 text-primary mr-4">
                   <Zap className="h-6 w-6" />
                 </div>
-                <h3 className="text-2xl font-bold text-foreground">Fun Facts</h3>
+                <h3 className="text-2xl font-bold text-foreground">Personal Projects</h3>
               </div>
 
-              <div className="space-y-4">
-                {[
-                  { icon: '🚀', text: 'Built my first website at age 16' },
-                  { icon: '☕', text: 'Average 4 cups of coffee per coding session' },
-                  { icon: '🌙', text: 'Night owl - most productive after 10 PM' },
-                  { icon: '📚', text: 'Read 1-2 tech books per month' },
-                  { icon: '🎮', text: 'Gaming enthusiast and UI/UX analyzer' },
-                  { icon: '🌱', text: 'Always learning - currently exploring AI/ML' }
-                ].map((fact, index) => (
+              <div className="space-y-6">
+                {projects.map((project, index) => (
                   <div
                     key={index}
-                    className="flex items-center p-3 rounded-lg bg-muted/20 hover:bg-muted/30 transition-colors duration-300"
+                    className="p-4 rounded-lg bg-muted/20 hover:bg-muted/30 transition-colors duration-300"
                   >
-                    <span className="text-2xl mr-4">{fact.icon}</span>
-                    <span className="text-muted-foreground">{fact.text}</span>
+                    <div className="flex justify-between items-start mb-2">
+                      <h4 className="font-semibold text-foreground">{project.title}</h4>
+                      {project.period && (
+                        <span className="text-sm text-muted-foreground">{project.period}</span>
+                      )}
+                    </div>
+                    <p className="text-sm text-muted-foreground mb-3">{project.description}</p>
+                    <div className="flex flex-wrap gap-2">
+                      {project.tech.map((tech, techIndex) => (
+                        <Badge
+                          key={techIndex}
+                          variant="secondary"
+                          className="bg-primary/10 text-primary border-primary/20"
+                        >
+                          {tech}
+                        </Badge>
+                      ))}
+                    </div>
                   </div>
                 ))}
               </div>

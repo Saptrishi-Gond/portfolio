@@ -4,10 +4,8 @@ import { Badge } from '@/components/ui/badge';
 import { 
   Briefcase, 
   GraduationCap, 
-  Rocket, 
-  Award, 
   Code, 
-  Palette, 
+  Book,
   Users, 
   TrendingUp 
 } from 'lucide-react';
@@ -26,73 +24,53 @@ interface JourneyStep {
 const journeySteps: JourneyStep[] = [
   {
     id: 1,
-    year: '2018',
-    title: 'The Beginning',
-    subtitle: 'Computer Science Foundation',
-    description: 'Started my journey in computer science, discovering the power of code and design.',
+    year: '2017',
+    title: 'Matriculation (10th)',
+    subtitle: 'Academic Foundation',
+    description: 'Completed 10th grade from Bihar School Examination Board (BSEB) with 55%.',
     icon: <GraduationCap className="h-6 w-6" />,
-    achievements: ['Data Structures & Algorithms', 'Object-Oriented Programming', 'Web Development Basics'],
+    achievements: ['Academic foundation', 'Science & Mathematics', 'First milestone'],
     type: 'education'
   },
   {
     id: 2,
     year: '2019',
-    title: 'First Steps',
-    subtitle: 'Junior Developer',
-    description: 'Landed my first role as a junior developer, learning industry best practices.',
-    icon: <Code className="h-6 w-6" />,
-    achievements: ['React.js Proficiency', 'Team Collaboration', 'Version Control Mastery'],
-    type: 'work'
+    title: 'Intermediate (12th) - PCM',
+    subtitle: 'Science Specialization',
+    description: 'Completed 12th grade in Physics, Chemistry, Mathematics from BSEB with 57%.',
+    icon: <Book className="h-6 w-6" />,
+    achievements: ['PCM specialization', 'Scientific approach', 'College preparation'],
+    type: 'education'
   },
   {
     id: 3,
-    year: '2020',
-    title: 'Design Meets Code',
-    subtitle: 'Full Stack Developer',
-    description: 'Expanded skills to include design thinking and full-stack development.',
-    icon: <Palette className="h-6 w-6" />,
-    achievements: ['UI/UX Design', 'Backend Development', 'Database Management'],
+    year: '2023',
+    title: 'Game Development Internship',
+    subtitle: 'First Industry Experience',
+    description: 'Summer internship focusing on game development and interactive applications.',
+    icon: <Code className="h-6 w-6" />,
+    achievements: ['Open world car racing game', 'Classic ping pong game', 'Game mechanics'],
     type: 'work'
   },
   {
     id: 4,
-    year: '2021',
-    title: 'Leadership Role',
-    subtitle: 'Senior Developer & Team Lead',
-    description: 'Stepped into leadership, mentoring junior developers and architecting solutions.',
-    icon: <Users className="h-6 w-6" />,
-    achievements: ['Team Leadership', 'Project Architecture', 'Mentorship Program'],
+    year: '2024',
+    title: 'Full Stack Development',
+    subtitle: 'CETPA Infotech Internship',
+    description: 'Summer intern at CETPA Infotech Pvt. Ltd. working with MERN Stack basics.',
+    icon: <Briefcase className="h-6 w-6" />,
+    achievements: ['MERN Stack basics', 'Responsive UIs', 'RESTful APIs', 'Team collaboration'],
     type: 'work'
   },
   {
     id: 5,
-    year: '2022',
-    title: 'Innovation Award',
-    subtitle: 'Outstanding Project Recognition',
-    description: 'Received recognition for innovative project that improved user experience by 40%.',
-    icon: <Award className="h-6 w-6" />,
-    achievements: ['40% UX Improvement', 'Innovation Award', 'Client Satisfaction'],
-    type: 'award'
-  },
-  {
-    id: 6,
-    year: '2023',
-    title: 'Digital Forge',
-    subtitle: 'Entrepreneurial Venture',
-    description: 'Founded Saptrishi Digital Forge, focusing on cutting-edge digital solutions.',
-    icon: <Rocket className="h-6 w-6" />,
-    achievements: ['Startup Launch', 'Client Portfolio Growth', 'Tech Innovation'],
-    type: 'milestone'
-  },
-  {
-    id: 7,
-    year: '2024',
-    title: 'Scaling Heights',
-    subtitle: 'Growing Impact',
-    description: 'Continuing to deliver exceptional digital experiences and growing the business.',
-    icon: <TrendingUp className="h-6 w-6" />,
-    achievements: ['Business Growth', 'Technology Leadership', 'Industry Recognition'],
-    type: 'milestone'
+    year: '2025',
+    title: 'BCA Graduation',
+    subtitle: 'Bachelor of Computer Applications',
+    description: 'Bachelor of Computer Applications from Amity University, Patna - June 2025.',
+    icon: <GraduationCap className="h-6 w-6" />,
+    achievements: ['Computer Applications degree', 'Full stack projects', 'Professional skills'],
+    type: 'education'
   }
 ];
 
@@ -272,10 +250,10 @@ const Journey = () => {
         {/* Stats Section */}
         <div className="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-8">
           {[
-            { number: '50+', label: 'Projects Completed', icon: <Briefcase className="h-6 w-6" /> },
-            { number: '6+', label: 'Years Experience', icon: <TrendingUp className="h-6 w-6" /> },
-            { number: '25+', label: 'Happy Clients', icon: <Users className="h-6 w-6" /> },
-            { number: '15+', label: 'Technologies Mastered', icon: <Code className="h-6 w-6" /> },
+            { number: '4+', label: 'Projects Built', icon: <Briefcase className="h-6 w-6" /> },
+            { number: '2', label: 'Internships', icon: <TrendingUp className="h-6 w-6" /> },
+            { number: '8+', label: 'Years Education', icon: <GraduationCap className="h-6 w-6" /> },
+            { number: '7+', label: 'Technologies', icon: <Code className="h-6 w-6" /> },
           ].map((stat, index) => (
             <Card
               key={index}
