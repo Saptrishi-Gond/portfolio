@@ -1,0 +1,66 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a0a0a0;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  
+  <!-- Decorative Elements -->
+  <circle cx="100" cy="100" r="2" fill="#8B5CF6" opacity="0.6"/>
+  <circle cx="1100" cy="530" r="3" fill="#06B6D4" opacity="0.4"/>
+  <circle cx="200" cy="500" r="1.5" fill="#10B981" opacity="0.8"/>
+  <circle cx="1000" cy="100" r="2.5" fill="#F59E0B" opacity="0.5"/>
+  
+  <!-- Main Logo -->
+  <circle cx="300" cy="315" r="120" fill="url(#logoGradient)" filter="url(#glow)" opacity="0.9"/>
+  <circle cx="300" cy="315" r="100" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  
+  <!-- Logo Letters -->
+  <path d="M270 270 Q285 255, 300 270 Q315 285, 300 300 Q285 315, 270 300 Q255 315, 270 330 Q285 345, 300 330 Q315 345, 300 360 Q285 375, 270 360" 
+        fill="none" stroke="white" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M315 285 Q330 270, 345 285 Q345 300, 330 300 Q315 300, 315 315 Q315 330, 330 330 Q345 330, 345 315 L337.5 315" 
+        fill="none" stroke="white" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+  
+  <!-- Text Content -->
+  <text x="500" y="280" fill="url(#textGradient)" font-family="Arial, sans-serif" font-size="72" font-weight="bold">
+    Saptrishi Gond
+  </text>
+  <text x="500" y="340" fill="#a0a0a0" font-family="Arial, sans-serif" font-size="32">
+    Expert Full-Stack Developer &amp; Designer
+  </text>
+  <text x="500" y="390" fill="#06B6D4" font-family="Arial, sans-serif" font-size="24">
+    Creating exceptional digital experiences through innovative design
+  </text>
+  
+  <!-- Tech Icons -->
+  <rect x="500" y="420" width="30" height="30" rx="4" fill="#8B5CF6" opacity="0.8"/>
+  <rect x="540" y="420" width="30" height="30" rx="4" fill="#06B6D4" opacity="0.8"/>
+  <rect x="580" y="420" width="30" height="30" rx="4" fill="#10B981" opacity="0.8"/>
+  <rect x="620" y="420" width="30" height="30" rx="4" fill="#F59E0B" opacity="0.8"/>
+  
+  <!-- Website URL -->
+  <text x="500" y="500" fill="#666" font-family="Arial, sans-serif" font-size="24">
+    Portfolio • saptrishigond@gmail.com
+  </text>
+</svg>

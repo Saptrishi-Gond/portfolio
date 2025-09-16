@@ -1,0 +1,56 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#10B981;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EF4444;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#primaryGradient)" filter="url(#shadow)" opacity="0.1"/>
+  
+  <!-- Main Logo Circle -->
+  <circle cx="100" cy="100" r="80" fill="url(#primaryGradient)" filter="url(#glow)"/>
+  
+  <!-- Inner Design Elements -->
+  <circle cx="100" cy="100" r="65" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="100" cy="100" r="50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <!-- Letter S -->
+  <path d="M85 65 Q95 55, 105 65 Q115 75, 105 85 Q95 95, 85 85 Q75 95, 85 105 Q95 115, 105 105 Q115 115, 105 125 Q95 135, 85 125" 
+        fill="none" stroke="white" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+  
+  <!-- Letter G -->
+  <path d="M115 75 Q125 65, 135 75 Q135 85, 125 85 Q115 85, 115 95 Q115 105, 125 105 Q135 105, 135 95 L130 95" 
+        fill="none" stroke="white" stroke-width="3" stroke-linecap="round" filter="url(#glow)"/>
+  
+  <!-- Tech Circuit Elements -->
+  <circle cx="70" cy="70" r="3" fill="url(#accentGradient)" opacity="0.8"/>
+  <circle cx="130" cy="70" r="3" fill="url(#accentGradient)" opacity="0.8"/>
+  <circle cx="70" cy="130" r="3" fill="url(#accentGradient)" opacity="0.8"/>
+  <circle cx="130" cy="130" r="3" fill="url(#accentGradient)" opacity="0.8"/>
+  
+  <!-- Connecting Lines -->
+  <line x1="73" y1="70" x2="85" y2="75" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <line x1="127" y1="70" x2="115" y2="75" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <line x1="73" y1="130" x2="85" y2="125" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <line x1="127" y1="130" x2="115" y2="125" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  
+  <!-- Outer Ring -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="url(#primaryGradient)" stroke-width="2" opacity="0.6"/>
+</svg>
